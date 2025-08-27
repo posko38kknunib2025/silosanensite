@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Robusta Silosanen Sumber Tengah - Warisan Alam Mulyorejo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        :root {
+            --primary-green: #8BA888;
+            --secondary-green: #C8D5B9;
+            --accent-green: #4A6B3D;
+            --light-cream: #FAF3DD;
+            --dark-brown: #3A2E26;
+            --tokopedia: #42b549;
+            --shopee: #ee4d2d;
+            --blibli: #0095da;
+            --lazada: #0f1479;
+            --whatsapp: #25d366;
+        }
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-cream);
+            color: var(--dark-brown);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        header {
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('background-silosanen.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+            position: relative;
+        }
+        
+        /* Logo pojok kanan atas */
+        .corner-logos {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+        
+        /* Logo pojok kiri atas */
+        .left-corner-logo {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+        
+        .corner-logo {
+            height: 40px;
+            width: auto;
+            max-width: 100px;
+            object-fit: contain;
+        }
+        
+        .logo {
+            width: 120px;
+            margin-bottom: 20px;
+            max-width: 100%;
+        }
+        
+        .logo-ptpn {
+            width: 70px;
+            max-width: 100%;
+        }
+        
+        .header-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            margin-top: 300px; /* Ditambah untuk menurunkan konten */
+        }
+        
+        h1 {
+            font-size: clamp(2rem, 5vw, 3rem);
+            margin-bottom: 26px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            line-height: 1.2;
+        }
+        
+        .tagline {
+            font-size: clamp(1rem, 3vw, 1.5rem);
+            margin-bottom: 30px;
+            font-style: italic;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+            max-width: 800px;
+            line-height: 1.4;
+        }
+        
+        nav {
+            background-color: var(--primary-green);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+        
+        nav li {
+            margin: 5px 10px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: clamp(0.8rem, 2vw, 1rem);
+            transition: all 0.3s ease;
+            padding: 5px 10px;
+            display: block;
+        }
+        
+        nav a:hover {
+            color: var(--light-cream);
+            border-bottom: 2px solid var(--light-cream);
+        }
+        
+        section {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            color: var(--accent-green);
+            margin-bottom: 30px;
+            font-size: clamp(1.5rem, 4vw, 2.2rem);
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary-green);
+            margin: 15px auto;
+        }
+        
+        .about-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        @media (min-width: 768px) {
+            .about-content {
+                flex-direction: row;
+            }
+        }
+        
+        .about-text {
+            flex: 1;
+            order: 2;
+        }
+        
+        @media (min-width: 768px) {
+            .about-text {
+                order: initial;
+            }
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            order: 1;
+            width: 100%;
+            max-width: 600px;
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        
+        .about-image img:hover {
+            transform: scale(1.05);
+        }
+        
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        @media (min-width: 600px) {
+            .philosophy-grid {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 30px;
+            }
+        }
+        
+        .philosophy-card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        
+        .philosophy-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+        
+        .philosophy-icon {
+            font-size: 2rem;
+            color: var(--accent-green);
+            margin-bottom: 15px;
+        }
+        
+        .product-showcase {
+            background-color: var(--secondary-green);
+            padding: 40px 20px;
+        }
+        
+        .product-container {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        @media (min-width: 500px) {
+            .product-container {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            }
+        }
+        
+        .product-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            margin: 0 auto;
+            width: 100%;
+            max-width: 350px;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .product-image {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .product-card:hover .product-image img {
+            transform: scale(1.1);
+        }
+        
+        .product-info {
+            padding: 15px;
+        }
+        
+        .product-name {
+            color: var(--accent-green);
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: white;
+            padding: 10px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .cta-button:hover {
+            background-color: var(--primary-green);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        footer {
+            background-color: var(--dark-brown);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        
+        .footer-logo {
+            width: 80px;
+            margin-bottom: 15px;
+            max-width: 100%;
+        }
+        
+        .social-icons {
+            margin: 15px 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 1.2rem;
+            transition: color 0.3s ease;
+        }
+        
+        .social-icons a:hover {
+            color: var(--secondary-green);
+        }
+        
+        .copyright {
+            margin-top: 15px;
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.7);
+        }
+        
+        /* Modal Pembelian */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 500px;
+            position: relative;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 28px;
+            cursor: pointer;
+            color: var(--dark-brown);
+            transition: color 0.3s ease;
+        }
+        
+        .close-modal:hover {
+            color: var(--accent-green);
+        }
+        
+        .purchase-options {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-top: 25px;
+        }
+        
+        .purchase-option {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 25px 20px;
+            border-radius: 12px;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: 2px solid transparent;
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .purchase-option:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            border-color: var(--accent-green);
+            background: rgba(74, 107, 61, 0.05);
+        }
+        
+        .platform-icon {
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin-bottom: 15px;
+            font-size: 32px;
+            color: white;
+            background: linear-gradient(145deg, var(--accent-green), var(--primary-green));
+            box-shadow: 0 5px 15px rgba(74, 107, 61, 0.3);
+            transition: transform 0.3s ease;
+        }
+        
+        .purchase-option:hover .platform-icon {
+            transform: scale(1.1);
+        }
+        
+        .platform-name {
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: var(--dark-brown);
+        }
+        
+        .platform-desc {
+            font-size: 14px;
+            color: #777;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        
+        .direct-link-btn {
+            display: inline-block;
+            background-color: var(--accent-green);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .direct-link-btn:hover {
+            background-color: var(--primary-green);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        /* Animasi untuk modal */
+        @keyframes modalAppear {
+            from {
+                opacity: 0;
+                transform: translateY(-50px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        
+        .modal-content {
+            animation: modalAppear 0.3s ease-out;
+        }
+        
+        /* Hamburger Menu untuk Mobile */
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+            padding: 10px;
+        }
+        
+        .hamburger {
+            width: 25px;
+            height: 3px;
+            background-color: white;
+            margin: 5px 0;
+            transition: all 0.3s ease;
+        }
+        
+        /* Gaya untuk bagian proses produksi */
+        .process-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        @media (min-width: 768px) {
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        .process-item {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .process-item:hover {
+            transform: translateY(-10px);
+        }
+        
+        .process-image {
+            height: 250px;
+            overflow: hidden;
+        }
+        
+        .process-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .process-item:hover .process-image img {
+            transform: scale(1.1);
+        }
+        
+        .process-details {
+            padding: 20px;
+        }
+        
+        .process-title {
+            color: var(--accent-green);
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        
+        .process-description {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        /* Gaya untuk produk - DIUBAH */
+        .product-grid {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .product-item {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            max-width: 600px;
+            width: 100%;
+        }
+        
+        .product-item:hover {
+            transform: translateY(-10px);
+        }
+        
+        .product-img {
+            height: 300px;
+            overflow: hidden;
+        }
+        
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .product-item:hover .product-img img {
+            transform: scale(1.1);
+        }
+        
+        .product-details {
+            padding: 25px;
+            text-align: center;
+        }
+        
+        .product-title {
+            color: var(--accent-green);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .product-description {
+            color: #666;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .product-specs {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .spec-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        
+        .spec-label {
+            font-weight: 500;
+            color: var(--dark-brown);
+        }
+        
+        .spec-value {
+            color: #666;
+        }
+        
+        /* Tombol Beli Sekarang yang terpusat */
+        .product-cta {
+            display: flex;
+            justify-content: center;
+            margin-top: 25px;
+        }
+        
+        @media (max-width: 600px) {
+            .corner-logos {
+                top: 15px;
+                right: 15px;
+                gap: 5px;
+            }
+            
+            .left-corner-logo {
+                top: 15px;
+                left: 15px;
+            }
+            
+            .corner-logo {
+                height: 30px;
+                max-width: 80px;
+            }
+            
+            .logo-ptpn {
+                width: 120px;
+            }
+            
+            nav ul {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+            }
+            
+            nav ul.active {
+                display: flex;
+            }
+            
+            .menu-toggle {
+                display: block;
+                position: absolute;
+                right: 20px;
+                top: 10px;
+            }
+            
+            nav {
+                padding: 15px 0;
+                position: relative;
+            }
+            
+            .nav-container {
+                position: relative;
+            }
+            
+            .purchase-options {
+                gap: 15px;
+            }
+            
+            .purchase-option {
+                padding: 20px 15px;
+            }
+            
+            .platform-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 28px;
+            }
+            
+            /* Penyesuaian header untuk mobile */
+            header {
+                justify-content: center;
+            }
+            
+            .header-content {
+                margin-top: 60px; /* Disesuaikan untuk mobile */
+            }
+            
+            .product-img {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Modal Pembelian -->
+    <div id="purchaseModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Pusat Pembelian Kopi Robusta Silosanen Sumber Tengah</h2>
+            <p>Untuk pembelian produk kami, silakan kunjungi halaman kontak pemasaran resmi PTPN 1 Regional 5:</p>
+            <div class="purchase-options">
+                <a href="https://ptpn1reg5.com/category/pemasaran/kontak-pemasaran/" target="_blank" class="purchase-option">
+                    <div class="platform-icon">
+                        <img src="logoPTPN1regional5-footer.png" alt="Logo PTPN" class="corner-logo">
+                    </div>
+                    <div class="platform-info">
+                        <div class="platform-name">PTPN 1 Regional 5</div>
+                        <div class="platform-desc">Kunjungi halaman kontak pemasaran resmi kami untuk informasi pembelian</div>
+                    </div>
+                    <span class="direct-link-btn">Kunjungi Halaman Pembelian</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <!-- Logo pojok kiri atas -->
+        <div class="left-corner-logo">
+            <img src="logoPTPN1regional5-footer.png" alt="Logo PTPN 1" class="logo-ptpn">
+        </div>
+        
+        <!-- Logo pojok kanan atas -->
+        <div class="corner-logos">
+            <img src="logo-pondok.png" alt="Logo Pondok" class="corner-logo">
+            <img src="logo-unib.png" alt="Logo Universitas Israelma" class="corner-logo">
+            <img src="pahlawan-santri.png" alt="Logo Pahlawan Santri" class="corner-logo">
+            <img src="kampus-merdeka.png" alt="Logo Kampus Merdeka" class="corner-logo">
+            <img src="logo-jember.png" alt="Logo Kabupaten Jember" class="corner-logo">
+        </div>
+        
+        <!-- Konten utama header - dipusatkan -->
+        <div class="header-content">
+            <h1>Kopi Robusta Silosanen Sumber Tengah</h1>
+            <p class="tagline">Warisan Alam Mulyorejo yang Penuh Makna</p>
+            <a href="#produk" class="cta-button">Jelajahi Produk Kami</a>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="nav-container">
+            <div class="menu-toggle">
+                <div class="hamburger"></div>
+                <div class="hamburger"></div>
+                <div class="hamburger"></div>
+            </div>
+            <ul id="nav-menu">
+                <li><a href="#tentang">Tentang Kami</a></li>
+                <li><a href="#filosofi">Filosofi</a></li>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#proses">Proses Produksi</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <section id="tentang">
+        <h2 class="section-title">Tentang Kopi Robusta Silosanen Sumber Tengah</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="kopitangandina.JPG" alt="Kebun Kopi Robusta Silosanen Sumber Tengah">
+            </div>
+            <div class="about-text">
+                <p>Kopi Robusta Silosanen Sumber Tengah merupakan produk unggulan dari PTPN 1 Regional 5 yang terletak di Dusun Silosanen, Desa Mulyorejo, Kecamatan Silo, Kabupaten Jember. Ditanam di ketinggian 400-700 mDpl dengan jenis tanah lotosol dan regosol, kopi robusta Silosanen Sumber Tengah memiliki cita rasa dan aroma yang khas seperti coklat.</p>
+                <p>Sebagai bagian dari program KKN Universitas Ibrahimy 2025 Posko 38, kami berkomitmen untuk mempromosikan dan mengembangkan potensi kopi robusta kebun Silosanen Sumber Tengah ini melalui pendekatan berkelanjutan yang menghormati alam dan kebudayaan setempat.</p>
+                <p>Setiap biji kopi Robusta Silosanen Sumber Tengah mengandung cerita tentang dedikasi masyarakat perkebunan dan kekayaan alamnya.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="filosofi" style="background-color: #f5f9f4;">
+        <h2 class="section-title">Filosofi Kopi Robusta Silosanen</h2>
+        <div class="philosophy-grid">
+            <div class="philosophy-card">
+                <div class="philosophy-icon">
+                    <i class="fas fa-mountain"></i>
+                </div>
+                <h3>Kesuburan Tanah</h3>
+                <p>Tipikal tanah Kebun Silosanen Sumber Tengah adalah Latosol dan Regosol yang memberikan nutrisi alami untuk mendukung pertumbuhan kopi robusta berkualitas tinggi.</p>
+            </div>
+            <div class="philosophy-card">
+                <div class="philosophy-icon">
+                    <i class="fas fa-hands-helping"></i>
+                </div>
+                <h3>Pemberdayaan Lokal</h3>
+                <p>Memberdayakan masyarakat di dalam dan disekitar kebun untuk berperan dan menjaga keberlangsungan pengelolaan kopi robusta Kebun Silosanen Sumber Tengah.</p>
+            </div>
+            <div class="philosophy-card">
+                <div class="philosophy-icon">
+                    <i class="fas fa-seedling"></i>
+                </div>
+                <h3>Keberlanjutan</h3>
+                <p>Kami percaya pada praktik perkebunan berkelanjutan yang menghormati alam. Setiap biji kopi diproduksi dengan tanggung jawab ekologis untuk menjaga warisan bagi generasi mendatang.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="proses">
+        <h2 class="section-title">Proses Produksi</h2>
+        
+        <div class="process-grid">
+            <div class="process-item">
+                <div class="process-image">
+                    <img src="langkah1.jpg" alt="Proses Panen Kopi">
+                </div>
+                <div class="process-details">
+                    <h3 class="process-title">1. Petik Kopi</h3>
+                    <p class="process-description">Hanya buah kopi yang benar-benar masak (warna merah) dipetik oleh tangan terampil pekerja kebun. Proses ini dilakukan dengan hati-hati untuk memastikan kualitas buah kopi tetap terjaga.</p>
+                </div>
+            </div>
+            
+            <div class="process-item">
+                <div class="process-image">
+                    <img src="pengolahan1.png" alt="Proses Pengolahan Kopi">
+                </div>
+                <div class="process-details">
+                    <h3 class="process-title">2. Pengolahan Kopi Robusta</h3>
+                    <p class="process-description">Proses terkontrol untuk menciptakan cita rasa optimal (Penggilingan/pulper, pencucian, pengeringan mekanis, penggerbusan). Setiap tahap diawasi ketat untuk memastikan standar kualitas terpenuhi.</p>
+                </div>
+            </div>
+            
+            <div class="process-item">
+                <div class="process-image">
+                    <img src="langkah3.jpg" alt="Proses Sortasi Kopi">
+                </div>
+                <div class="process-details">
+                    <h3 class="process-title">3. Sortasi dan Pengemasan</h3>
+                    <p class="process-description">Pemilahan biji-biji kopi sesuai standar mutu untuk kemudian dikemas perjenis mutu: R/WP-1L, R/WP-1M, R/WP-1S, R/WP-4, R/WP-Lokal, R/DP-Lokal.</p>
+                </div>
+            </div>
+            
+            <div class="process-item">
+                <div class="process-image">
+                    <img src="citarasa.jpg" alt="Proses Pengujian Kopi">
+                </div>
+                <div class="process-details">
+                    <h3 class="process-title">4. Pengujian Mutu</h3>
+                    <p class="process-description">Melakukan uji cita rasa atau uji inderawi dengan cuptasting untuk memastikan tidak ada cacat rasa. Hanya kopi dengan kualitas terbaik yang lolos seleksi ketat ini.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="produk" class="product-showcase">
+        <h2 class="section-title" style="color: white;">Produk Kami</h2>
+        
+        <div class="product-grid">
+            <div class="product-item">
+                <div class="product-img">
+                    <img src="kopisilosanen-.png" alt="Kopi Robusta Green Bean">
+                </div>
+                <div class="product-details">
+                    <h3 class="product-title">Kopi Robusta Green Bean</h3>
+                    <p class="product-description">Biji kopi robusta mentah berkualitas tinggi dari Kebun Silosanen Sumber Tengah. Dipetik dan diproses dengan standar ketat untuk memastikan cita rasa optimal.</p>
+                    <div class="product-specs">
+                        <div class="spec-item">
+                            <span class="spec-label">Jenis:</span>
+                            <span class="spec-value">Green Bean (Biji Hijau)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Grade:</span>
+                            <span class="spec-value">R/WP-1L, R/WP-1M, R/WP-1S</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Target:</span>
+                            <span class="spec-value">Ekspor (Italia dan negara lainnya)</span>
+                        </div>
+                    </div>
+                    <div class="product-cta">
+                        <button class="cta-button" onclick="openPurchaseModal('Kopi Robusta Green Bean')">Beli Sekarang</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="kontak">
+        <h2 class="section-title">Hubungi Kami</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>Untuk informasi lebih lanjut tentang Kopi Robusta Silosanen Sumber Tengah atau pemesanan produk, silahkan hubungi kami:</p>
+                <p><i class="fas fa-map-marker-alt"></i> <strong>Alamat:</strong> PTPN 1 Regional 5, Silosanen Sumber Tengah, Mulyorejo</p>
+                <p><i class="fas fa-phone"></i> <strong>Telepon:</strong> (031) 3524596</p>
+                <p><i class="fas fa-envelope"></i> <strong>Email:</strong> skrh_reg5@ptpn1.co.id</p>
+                <p><i class="fas fa-link"></i> <strong>Link:</strong> https://ptpn1reg5.com/category/pemasaran/kontak-pemasaran/</p>
+                <p><i class="fas fa-users"></i> <strong>KKN Posko 38:</strong> Universitas Ibrahimy 2025</p>
+            </div>
+            <div class="about-image">
+                <img src="fotobareng1.jpg" alt="Lokasi PTPN 1 Regional 5">
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <img src="logoPTPN1regional5-footer.png" alt="Logo PTPN 1" class="footer-logo">
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p>Kopi Robusta Silosanen Sumber Tengah - Warisan Alam Mulyorejo</p>
+        <p class="copyright">© 2025 KKN Universitas Ibrahimy Posko 38. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navMenu = document.querySelector('#nav-menu');
+        
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            
+            // Animasi hamburger icon
+            const hamburgers = document.querySelectorAll('.hamburger');
+            if (navMenu.classList.contains('active')) {
+                hamburgers[0].style.transform = 'rotate(45deg) translate(5px, 6px)';
+                hamburgers[1].style.opacity = '0';
+                hamburgers[2].style.transform = 'rotate(-45deg) translate(5px, -6px)';
+            } else {
+                hamburgers.forEach(hamburger => {
+                    hamburger.style.transform = '';
+                    hamburger.style.opacity = '';
+                });
+            }
+        });
+        
+        // Tutup mobile menu ketika link diklik
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 600) {
+                    navMenu.classList.remove('active');
+                    const hamburgers = document.querySelectorAll('.hamburger');
+                    hamburgers.forEach(hamburger => {
+                        hamburger.style.transform = '';
+                        hamburger.style.opacity = '';
+                    });
+                }
+            });
+        });
+        
+        // Smooth scrolling untuk semua link
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Modal Pembelian
+        const modal = document.getElementById("purchaseModal");
+        const closeModal = document.querySelector(".close-modal");
+        
+        function openPurchaseModal(productName) {
+            modal.style.display = "flex";
+            document.body.style.overflow = "hidden";
+        }
+        
+        closeModal.addEventListener("click", function() {
+            modal.style.display = "none";
+            document.body.style.overflow = "auto";
+        });
+        
+        window.addEventListener("click", function(event) {
+            if (event.target == modal) {
+                modal.style.display = "none";
+                document.body.style.overflow = "auto";
+            }
+        });
+    </script>
+</body>
+</html>
